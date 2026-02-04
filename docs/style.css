@@ -1,0 +1,106 @@
+:root {
+  color-scheme: light;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: #0f172a;
+  background: #f8fafc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  padding: 4rem 6vw;
+}
+
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 640px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-weight: 600;
+  color: #64748b;
+  font-size: 0.75rem;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 6vw, 3.75rem);
+  line-height: 1.1;
+  color: #0f172a;
+}
+
+.lede {
+  font-size: 1.1rem;
+  color: #334155;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+a {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px -12px rgba(15, 23, 42, 0.35);
+}
+
+.primary {
+  background: #2563eb;
+  color: white;
+}
+
+.ghost {
+  border: 1px solid #cbd5f5;
+  color: #1e3a8a;
+  background: white;
+}
+
+.features {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.features article {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 20px -18px rgba(15, 23, 42, 0.4);
+}
+
+.features h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+footer {
+  margin-top: auto;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+code {
+  background: #e2e8f0;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+}
